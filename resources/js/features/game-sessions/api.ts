@@ -1,5 +1,4 @@
 import { decodeJson, httpRequest, runEffect, withRetry } from '@/lib/apiCore';
-import { MessageResponseSchema } from '@/schemas/App/Data/MessageResponse';
 import { GameSessionDataSchema } from '@/schemas/App/Data/Models/GameSessionData';
 import { GameSessionsLobbyResponseDataSchema } from '@/schemas/App/Data/Models/GameSessionsLobbyResponseData';
 import { SessionParticipantDataSchema } from '@/schemas/App/Data/Models/SessionParticipantData';
@@ -7,6 +6,7 @@ import { GameSessionRoomViewDataSchema } from '@/schemas/App/Data/Responses/Game
 import { MyGameSessionsResponseDataSchema } from '@/schemas/App/Data/Responses/MyGameSessionsResponseData';
 import { QuizModesListResponseDataSchema } from '@/schemas/App/Data/Responses/QuizModesListResponseData';
 import { ScoringRulesListResponseDataSchema } from '@/schemas/App/Data/Responses/ScoringRulesListResponseData';
+import { MessageResponseSchema } from '@/schemas/App/Features/Auth/Responses/MessageResponse';
 import { Effect, pipe } from 'effect';
 
 export async function fetchGameSessionsLobby() {

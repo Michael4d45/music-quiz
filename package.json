@@ -10,12 +10,13 @@
         "format": "prettier --write resources/",
         "format:check": "prettier --check resources/",
         "lint": "eslint . --fix",
-        "types": "tsc --noEmit"
+        "types": "tsc --noEmit",
+        "types:generate": "effect-schema transform --config effect-schema.toml"
     },
     "devDependencies": {
         "@eslint/js": "^9.39.2",
+        "@michael4d45/effect-schema-generator": "^0.7.2",
         "@tailwindcss/vite": "^4.1.18",
-        "@types/minimatch": "^5.1.2",
         "@types/react": "^19.2.7",
         "@types/react-dom": "^19.2.3",
         "@vitejs/plugin-react": "^5.1.2",

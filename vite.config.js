@@ -5,7 +5,7 @@ import { resolve } from 'path';
 import { visualizer } from 'rollup-plugin-visualizer';
 import { defineConfig, loadEnv } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
-import { laravelDataTypes } from './laravelDataTypes';
+import { laravelDataTypes } from '@michael4d45/effect-schema-generator/vite';
 
 export default defineConfig(({ mode }) => {
     const env = loadEnv(mode, process.cwd(), '');

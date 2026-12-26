@@ -1,8 +1,8 @@
 import { decodeJson, httpRequest, runEffect, withRetry } from '@/lib/apiCore';
-import { MessageResponseSchema } from '@/schemas/App/Data/MessageResponse';
 import { MusicTrackDataSchema } from '@/schemas/App/Data/Models/MusicTrackData';
 import { MyMusicTracksResponseDataSchema } from '@/schemas/App/Data/Responses/MyMusicTracksResponseData';
 import type { MusicTrackOriginKind } from '@/schemas/App/Enums/MusicTrackOriginKind';
+import { MessageResponseSchema } from '@/schemas/App/Features/Auth/Responses/MessageResponse';
 import { Effect, pipe } from 'effect';
 
 export async function fetchMyMusicTracks() {

@@ -33,7 +33,7 @@ A modern, high-performance **Laravel 12 + React 19** music quiz game featuring a
 ### Backend: Action-Oriented Design
 Instead of traditional controllers, business logic is encapsulated in single-responsibility **Action classes** (`app/Actions/`).
 - **Data Layer**: `app/Data/` contains Models (DTOs), Requests (Validation), and Responses.
-- **Type Safety**: PHP Data classes automatically generate TypeScript **Effect Schemas** via `spatie/laravel-typescript-transformer`.
+- **Type Safety**: PHP Data classes automatically generate TypeScript **Effect Schemas** via `effect-schema-generator` (`effect-schema.toml`).
 
 ### Frontend: Effect-Based Data Management
 The frontend leverages the **Effect** library to handle side effects, ensuring type safety and explicit error handling.
@@ -100,7 +100,7 @@ When adding a new feature, follow this checklist:
 2.  **Data Layer**: Create DTOs in `app/Data/Models/`, `app/Data/Requests/`, and `app/Data/Response/`.
 3.  **Business Logic**: Implement an Action class in `app/Actions/`.
 4.  **API Routes**: Register the action in `routes/api.php`.
-5.  **Type Sync**: Run `php artisan effect-schema:transform` to update frontend schemas.
+5.  **Type Sync**: Run `npm run types:generate` (or `php artisan effect-schema:transform`) to update frontend schemas.
 6.  **Frontend**: 
     - Add the endpoint to `apiClient.ts`.
     - Create the React component and loader.
@@ -126,7 +126,7 @@ composer run dev
 ```
 
 ### Key Commands
-- `php artisan effect-schema:transform` - Sync PHP types to TypeScript.
+- `npm run types:generate` - Sync PHP types to TypeScript (also available via `php artisan effect-schema:transform`).
 - `php artisan reverb:start` - Start the WebSocket server for real-time features.
 - `php artisan test` - Run the Pest test suite.
 - `npm run lint` - Run ESLint and Prettier.

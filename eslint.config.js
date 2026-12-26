@@ -96,7 +96,6 @@ export default [
             'resources/js/routes',
             'resources/js/actions',
             'eslint.config.js',
-            'laravelDataTypes.ts',
             'vite.config.js',
             'reports',
             'resources/js/schemas',

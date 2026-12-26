@@ -1,9 +1,9 @@
 import { decodeJson, httpRequest, runEffect, withRetry } from '@/lib/apiCore';
-import { MessageResponseSchema } from '@/schemas/App/Data/MessageResponse';
 import { PlaylistDataSchema } from '@/schemas/App/Data/Models/PlaylistData';
 import { PlaylistItemDataSchema } from '@/schemas/App/Data/Models/PlaylistItemData';
 import { MyPlaylistItemsResponseDataSchema } from '@/schemas/App/Data/Responses/MyPlaylistItemsResponseData';
 import { MyPlaylistsResponseDataSchema } from '@/schemas/App/Data/Responses/MyPlaylistsResponseData';
+import { MessageResponseSchema } from '@/schemas/App/Features/Auth/Responses/MessageResponse';
 import { Effect, pipe } from 'effect';
 
 export async function createPlaylistQuestion(

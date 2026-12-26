@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/Button';
 import { GoogleIcon } from '@/components/ui/GoogleIcon';
 import { useAuth } from '@/features/auth/AuthContext';
 import { authManager } from '@/features/auth/authManager';
-import { UserData } from '@/schemas/App/Data/Models';
+import { UserData } from '@/schemas/App/Data/Models/UserData';
 import { useState } from 'react';
 import toast from 'react-hot-toast';
 import { useLoaderData, useNavigate } from 'react-router-dom';
